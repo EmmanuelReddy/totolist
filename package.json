@@ -1,0 +1,23 @@
+{
+  "name": "todoapp",
+  "version": "1.0.0",
+  "description": "Full-stack Todo Application",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "build:frontend": "cd frontend && npm run build",
+    "test:db": "cd backend && npm run test-db"
+  },
+  "keywords": [
+    "todo",
+    "react",
+    "nodejs",
+    "postgresql",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
